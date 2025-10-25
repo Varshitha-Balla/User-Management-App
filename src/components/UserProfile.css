@@ -1,0 +1,25 @@
+.profile-tab {
+  background-color: #f6f6f6;
+  color: #8e8c8c;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-weight: 500;
+  font-size: 15px;
+  transition: all 0.2s ease-in-out;
+}
+
+.profile-tab:hover {
+  background-color: #ececec;
+}
+
+.active-tab {
+  background-color: #f3eefe !important;
+  color: #7b2ff7 !important;
+  border: 1px solid #e0ccff !important;
+}
+
+.profile-tab:focus {
+  outline: none;
+  box-shadow: none;
+}
